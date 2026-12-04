@@ -1,5 +1,6 @@
 var roboticsMotorBlockColor = "#0090f5";
 var roboticsSensorBlockColor = "#9b6af6";
+var roboticsColorBlockColor = "#7ba10f"; // Cam bien mau (robotics_color_*): xanh olive
 
 const ImgUrl2 = "https://ohstem-public.s3.ap-southeast-1.amazonaws.com/extensions/AITT-VN/yolobit_extension_rover/images/";
 
@@ -1628,7 +1629,7 @@ const VisionBotGyroColor = "#066e31";
 const VisionBotTestColor = "#ff7513";
 const VisionBotGamepadColor = "#e74c3c";
 const VisionBotLineColorA = "#c50bb6";
-const VisionBotLineColorB = "#800375";
+const VisionBotLineColorB = "#c50bb6"; // Line 4 mat B: lay mau cua Line 4 mat A (VisionBotLineColorA)
 
 // Block: visionbot_motor_init_full (gộp khởi tạo động cơ + cài đặt encoder)
 Blockly.Blocks['visionbot_motor_init_full'] = {
@@ -3551,7 +3552,7 @@ Blockly.Blocks['robotics_color_start'] = {
       "inputsInline": true,
       "previousStatement": null,
       "nextStatement": null,
-      "colour": roboticsSensorBlockColor,
+      "colour": roboticsColorBlockColor,
       "tooltip": "",
       "helpUrl": ""
     });
@@ -3578,7 +3579,7 @@ Blockly.Blocks['robotics_color_detect'] = {
           "columns": 3
         }
       ],
-      "colour": roboticsSensorBlockColor,
+      "colour": roboticsColorBlockColor,
       "output": "Boolean",
       "tooltip": "",
       "helpUrl": ""
@@ -3611,7 +3612,7 @@ Blockly.Blocks['robotics_color_read'] = {
           ]
         }
       ],
-      "colour": roboticsSensorBlockColor,
+      "colour": roboticsColorBlockColor,
       "output": "Number",
       "tooltip": "",
       "helpUrl": ""
@@ -3659,7 +3660,7 @@ Blockly.Blocks['robotics_color_calibrate'] = {
       "inputsInline": true,
       "previousStatement": null,
       "nextStatement": null,
-      "colour": roboticsSensorBlockColor,
+      "colour": roboticsColorBlockColor,
       "tooltip": "",
       "helpUrl": ""
     });
@@ -3692,7 +3693,7 @@ Blockly.Blocks['robotics_color_set_white_led'] = {
       "inputsInline": true,
       "previousStatement": null,
       "nextStatement": null,
-      "colour": roboticsSensorBlockColor,
+      "colour": roboticsColorBlockColor,
       "tooltip": "",
       "helpUrl": ""
     });
@@ -3715,7 +3716,7 @@ Blockly.Python["robotics_color_set_white_led"] = function (block) {
 //  song vi read_raw() la thanh ghi khac, khong nam trong cache digital.
 // ============================================================================
 
-var roboticsLineBlockColor = "#34ccf1";
+var roboticsLineBlockColor = "#800375"; // Line 5 mat: lay mau cu cua Line 4 mat B
 
 function line5DetectOptions(name) {
   return {

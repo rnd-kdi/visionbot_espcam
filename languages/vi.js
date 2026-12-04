@@ -118,8 +118,8 @@ Blockly.Msg.VISIONBOT_TURN_DEGREE_TOOLTIP = "VisionBot xoay theo góc với tố
 Blockly.Msg.VISIONBOT_LABEL_CAMERA_READ = "Đọc camera";
 Blockly.Msg.VISIONBOT_LABEL_OBJECT_TRACKING = "Theo dõi đối tượng";
 Blockly.Msg.VISIONBOT_LABEL_CAMERA_LINE = "Dò line Camera";
-Blockly.Msg.AI_CAMERA_UART_INIT = "Khởi tạo CAMERA AI chân RX %1 TX %2";
-Blockly.Msg.AI_CAMERA_UART_INIT_TOOLTIP = "Khởi tạo kết nối CAMERA AI qua UART. Chọn chân RX/TX (D3-D8), mặc định D3/D4.";
+Blockly.Msg.AI_CAMERA_UART_INIT = "Khởi tạo Camera AI chân RX %1 TX %2";
+Blockly.Msg.AI_CAMERA_UART_INIT_TOOLTIP = "Khởi tạo kết nối Camera AI qua UART. Chọn chân RX/TX (D3-D8), mặc định D3/D4.";
 Blockly.Msg.AI_CAMERA_SET_MODE = "Đổi mode Camera AI sang %1";
 Blockly.Msg.AI_CAMERA_SET_MODE_TOOLTIP = "Gửi lệnh đổi mode hoạt động cho Camera AI (Menu chính, Object tracking, Line tracking, Face detection, Color recognition, Barcode scanner, Teachable machine, Settings)";
 Blockly.Msg.AI_CAMERA_MODE_0 = "Menu chính";
@@ -180,7 +180,7 @@ Blockly.Msg.VISIONBOT_FOLLOW_LINE_CAMERA_STOP_TOOLTIP = "Dừng dò line bằng 
 
 // VisionBot — menu SENSOR
 Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_A = "LINE SENSOR A chân I2C";
-Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_B = "LINE SENSOR B chân D";
+Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_B = "LINE SENSOR B chân Digital";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_INIT = "Khởi tạo cảm biến dò line A chân I2C";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_INIT_TOOLTIP = "Khởi tạo cảm biến dò line A (gắn vào cổng I2C cố định)";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_UPDATE = "Cập nhật cảm biến dò line A";
@@ -217,9 +217,9 @@ Blockly.Msg.VISIONBOT_GAMEPAD_RESUME_ACTION = "tiếp tục";
 
 Blockly.Msg.VISIONBOT_OPTION_NO = "KHÔNG";
 Blockly.Msg.VISIONBOT_OPTION_YES = "CÓ";
-Blockly.Msg.VISIONBOT_MOTOR_RUN = "Động cơ %1 quay tốc độ %2 %% đảo chiều %3";
+Blockly.Msg.VISIONBOT_MOTOR_RUN = "Động cơ %1 quay tốc độ %2 %%, đảo chiều %3";
 Blockly.Msg.VISIONBOT_MOTOR_RUN_TOOLTIP = "Quay động cơ với tốc độ chỉ định (0 để dừng)";
-Blockly.Msg.VISIONBOT_MOTOR_RUN_FOR = "Động cơ %1 quay tốc độ %2 %% trong %3 giây đảo chiều %4";
+Blockly.Msg.VISIONBOT_MOTOR_RUN_FOR = "Động cơ %1 quay tốc độ %2 %% trong %3 giây, đảo chiều %4";
 Blockly.Msg.VISIONBOT_MOTOR_RUN_FOR_TOOLTIP = "Quay động cơ với tốc độ chỉ định trong N giây rồi dừng";
 Blockly.Msg.VISIONBOT_MOTOR_STOP = "Dừng động cơ %1";
 Blockly.Msg.VISIONBOT_MOTOR_STOP_TOOLTIP = "Dừng động cơ chỉ định";

@@ -325,8 +325,13 @@
     </category>
 
     <category id="visionbot-sensor" name="SENSOR" colour="#9b6af6" icon="microchip">
-      <label text="{{ROBOTICS_CAT_BAT_SENSOR}}" web-class="blockLabelStyle"></label>
-      <block type="robotics_get_battery" />
+      <label text="{{ROBOTICS_CAT_LINE5_SENSOR}}" web-class="blockLabelStyle"></label>
+      <block type="robotics_line5_init" />
+      <!-- Tam an: khoi doc I2C moi lan, khong dung cache/update nua (backup, xoa sau khi test on) -->
+      <!-- <block type="robotics_line5_update" /> -->
+      <block type="robotics_line5_read_all" />
+      <block type="robotics_line5_read_mode" />
+      <block type="robotics_line5_set_white_led" />
 
       <sep gap="30"></sep>
       <label text="{{VISIONBOT_LABEL_LINE_SENSOR_A}}" web-class="blockLabelStyle"></label>
@@ -335,15 +340,6 @@
       <!-- <block type="visionbot_line_sensor_update" /> -->
       <block type="visionbot_line_sensor_read_all" />
       <block type="visionbot_line_sensor_read" />
-
-      <sep gap="30"></sep>
-      <label text="{{ROBOTICS_CAT_LINE5_SENSOR}}" web-class="blockLabelStyle"></label>
-      <block type="robotics_line5_init" />
-      <!-- Tam an: khoi doc I2C moi lan, khong dung cache/update nua (backup, xoa sau khi test on) -->
-      <!-- <block type="robotics_line5_update" /> -->
-      <block type="robotics_line5_read_all" />
-      <block type="robotics_line5_read_mode" />
-      <block type="robotics_line5_set_white_led" />
 
       <sep gap="30"></sep>
       <label text="{{VISIONBOT_LABEL_LINE_SENSOR_B}}" web-class="blockLabelStyle"></label>
@@ -381,6 +377,10 @@
       <block type="robotics_angle_sensor_get_imu" />
       <block type="robotics_angle_sensor_reset" />
       <block type="robotics_angle_sensor_config" />
+
+      <sep gap="30"></sep>
+      <label text="{{ROBOTICS_CAT_BAT_SENSOR}}" web-class="blockLabelStyle"></label>
+      <block type="robotics_get_battery" />
     </category>
 
     <!-- <category id="visionbot-test" name="TEST" colour="#7f8c8d" icon="bug">
