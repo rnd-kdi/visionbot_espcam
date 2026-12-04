@@ -179,8 +179,8 @@ Blockly.Msg.VISIONBOT_FOLLOW_LINE_CAMERA_STOP = "Dừng dò line camera";
 Blockly.Msg.VISIONBOT_FOLLOW_LINE_CAMERA_STOP_TOOLTIP = "Dừng dò line bằng camera";
 
 // VisionBot — menu SENSOR
-Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_A = "LINE SENSOR A chân I2C";
-Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_B = "LINE SENSOR B chân Digital";
+Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_A = "Line sensor A chân I2C";
+Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_B = "Line sensor B chân Digital";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_INIT = "Khởi tạo cảm biến dò line A chân I2C";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_INIT_TOOLTIP = "Khởi tạo cảm biến dò line A (gắn vào cổng I2C cố định)";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_UPDATE = "Cập nhật cảm biến dò line A";

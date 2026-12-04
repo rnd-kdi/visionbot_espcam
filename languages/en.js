@@ -179,8 +179,8 @@ Blockly.Msg.VISIONBOT_FOLLOW_LINE_CAMERA_STOP = "Stop camera line follow";
 Blockly.Msg.VISIONBOT_FOLLOW_LINE_CAMERA_STOP_TOOLTIP = "Stop camera line following";
 
 // VisionBot — SENSOR menu
-Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_A = "LINE SENSOR A (I2C pins)";
-Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_B = "LINE SENSOR B (D pins)";
+Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_A = "Line sensor A (I2C pins)";
+Blockly.Msg.VISIONBOT_LABEL_LINE_SENSOR_B = "Line sensor B (D pins)";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_INIT = "Init line sensor A on I2C pins";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_INIT_TOOLTIP = "Init line sensor A (fixed I2C port)";
 Blockly.Msg.VISIONBOT_LINE_SENSOR_UPDATE = "Update line sensor A";
